@@ -1,0 +1,19 @@
+name: ar6-sea-level-components
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - ipykernel
+  - numpy
+  - pandas
+  - pyarrow
+  - xarray
+  - netcdf4
+  - h5netcdf
+  - matplotlib
+  - geopandas
+  - pyogrio
+  - shapely
+  - pyproj
+  - openpyxl
